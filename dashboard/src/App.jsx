@@ -24,7 +24,7 @@ import {
   UserRound,
 } from "lucide-react";
 import { formatDistanceToNow } from "date-fns";
-import { supabase } from "./lib/supabase";
+import { supabase } from "./supabase";
 
 const SOURCE_LABELS = {
   news: "Kompas / News",
