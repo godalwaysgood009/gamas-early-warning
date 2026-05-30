@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+crawl4ai
+beautifulsoup4
+python-dotenv
+pydantic
+playwright

@@ -1,0 +1,42 @@
+# ENV
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# Node / React / Vite
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Cloudflare
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# Logs / output
+logs/
+outputs/
+output/
+data/
+*.log
+*.jsonl
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
